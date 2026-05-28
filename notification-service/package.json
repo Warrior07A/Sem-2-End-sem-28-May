@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "prisma": "^7.8.0",
+    "redis": "^5.12.1",
+    "resend": "^6.12.4"
+  }
+}
